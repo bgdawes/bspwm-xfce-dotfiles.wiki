@@ -56,4 +56,4 @@ Add instructions to autostart bspwm, sxhkd, and compton
 Add configuration file notes
 
 ## Additional notes
-Add notes to rename work sessions to follow roman numeral naming conventksjfd in 
+Add notes to rename work sessions to follow roman numeral bspwm workspace naming convention 

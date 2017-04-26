@@ -36,7 +36,7 @@ If you are interested in tiling WM's but you're also an id10t (like me) the foll
 - Uncomment line #KillUserProcesses=no and change to ‘yes’
 
 
-## Install bspwm, sxhkd, compton, and rofi | Make directories | Copy Dots
+## Install bspwm, sxhkd, compton, and [OPTIONAL] rofi | Make directories | Copy Dots
 - If you're running Arch Linux, run the command below, otherwise get these packages however you have to source them according to your distribution:
 
 `pacman -S bspwm sxhkd compton rofi`

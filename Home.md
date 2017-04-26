@@ -42,3 +42,18 @@ If you are interested in tiling WM's but you're also an id10t (like me) the foll
 `mkdir ~/.config/rofi/`
 
 - Copy dotfiles to the directories you just created
+
+## Deactivate xfwm4
+Add instructions to deactivate xfwm4
+
+## Remove XFCE hotkeys
+Add instructions to remove all XFCE hotkeys
+
+## Autostart required applications in XFCE
+Add instructions to autostart bspwm, sxhkd, and compton
+
+## Dotfile notes
+Add configuration file notes
+
+## Additional notes
+Add notes to rename work sessions to follow roman numeral naming conventksjfd in 

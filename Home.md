@@ -3,13 +3,13 @@
 If you are interested in tiling WM's but you're also an id10t (like me) the following guide below will walk you through setting up the best (imho) tiling WM ( **bspwm** ) to run alongside XFCE. This setup is nice for n00b id10ts because it grants you all of the great features of a tiling WM without having to sacrifice the conveniences of a DE (in this case, XFCE).
 
 **Table of Contents**
-- [OPTIONAL] Create new user: xfcebspwm
-- Install bspwm, sxhkd, compton, and rofi | Make directories | Copy Dots
-- Deactivate xfwm4
-- Remove XFCE hotkeys
-- Autostart required applications in XFCE
-- Dotfile notes
-- Additional notes
+- [[OPTIONAL] Create new user: xfcebspwm](https://github.com/bgdawes/bspwm-xfce-dotfiles/wiki#optional-create-new-user-xfcebspwm)
+- [Install bspwm, sxhkd, compton, and rofi | Make directories | Copy Dots](https://github.com/bgdawes/bspwm-xfce-dotfiles/wiki#install-bspwm-sxhkd-compton-and-rofi--make-directories--copy-dots)
+- [Deactivate xfwm4](https://github.com/bgdawes/bspwm-xfce-dotfiles/wiki#deactivate-xfwm4)
+- [Remove XFCE hotkeys](https://github.com/bgdawes/bspwm-xfce-dotfiles/wiki#remove-xfce-hotkeys)
+- [Autostart required applications in XFCE](https://github.com/bgdawes/bspwm-xfce-dotfiles/wiki#autostart-required-applications-in-xfce)
+- [Dotfile notes](https://github.com/bgdawes/bspwm-xfce-dotfiles/wiki#dotfile-notes)
+- [Additional notes](https://github.com/bgdawes/bspwm-xfce-dotfiles/wiki#additional-notes)
 
 
 ## [OPTIONAL] Create new user: xfcebspwm

@@ -4,7 +4,7 @@ If you are interested in tiling WM's but you're also an id10t (like me) the foll
 
 **Table of Contents**
 - [[OPTIONAL] Create new user: xfcebspwm](https://github.com/bgdawes/bspwm-xfce-dotfiles/wiki#optional-create-new-user-xfcebspwm)
-- [Install bspwm, sxhkd, compton, and [OPTIONAL] rofi | Make directories | Copy Dots](https://github.com/bgdawes/bspwm-xfce-dotfiles/wiki#install-bspwm-sxhkd-compton-and-rofi--make-directories--copy-dots)
+- [Install bspwm, sxhkd, compton, and [OPTIONAL] rofi | Make directories | Copy Dots](https://github.com/bgdawes/bspwm-xfce-dotfiles/wiki#install-bspwm-sxhkd-compton-and-optional-rofi--make-directories--copy-dots)
 - [Deactivate xfwm4](https://github.com/bgdawes/bspwm-xfce-dotfiles/wiki#deactivate-xfwm4)
 - [Remove XFCE hotkeys](https://github.com/bgdawes/bspwm-xfce-dotfiles/wiki#remove-xfce-hotkeys)
 - [Autostart required applications in XFCE](https://github.com/bgdawes/bspwm-xfce-dotfiles/wiki#autostart-required-applications-in-xfce)

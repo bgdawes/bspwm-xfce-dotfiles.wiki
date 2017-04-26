@@ -2,7 +2,17 @@
 
 If you are interested in tiling WM's but you're also an id10t (like me) the following guide below will walk you through setting up the best (imho) tiling WM ( **bspwm** ) to run alongside XFCE. This setup is nice for n00b id10ts because it grants you all of the great features of a tiling WM without having to sacrifice the conveniences of a DE (in this case, XFCE).
 
-## Create new user: xfcebspwm
+**Table of Contents**
+- [OPTIONAL] Create new user: xfcebspwm
+- Install bspwm, sxhkd, compton, and rofi | Make directories | Copy Dots
+- Deactivate xfwm4
+- Remove XFCE hotkeys
+- Autostart required applications in XFCE
+- Dotfile notes
+- Additional notes
+
+
+## [OPTIONAL] Create new user: xfcebspwm
 
 
 > You may or may not want to do this step. If you've got a good setup already, I highly recommend doing this because any tweaks/changes/modifications you make won't f' up your existing setup; then, once you're happy with your configurations, apply the same settings to any user you like. Creating another user is a nice way to make your own sandbox.

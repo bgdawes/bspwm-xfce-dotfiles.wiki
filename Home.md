@@ -37,8 +37,8 @@ If you are interested in tiling WM's but you're also an id10t (like me) the foll
 
 
 ## Install bspwm, sxhkd, compton, and [OPTIONAL] rofi | Make directories | Copy Dots
-> bspwm relies on sxhkd for window management. sxhkd is a 'Simple X hotkey daemon' or, in n00b terms, a program that assigns hotkeys to control windows in bspwm. sxhkd is coded incredibly well and could not be easier to configure once you understand how it works. compton is a 'standalone composite manager' or, in n00b terms, a program that makes your windows look cool. You need to install compton if you want fancy shadows, fading effects, transparency, etc. Lastly, rofi is a 'window switcher, run dialog, ssh-launcher and dmenu replacement'. Installing bspwm on top of XFCE really eliminates the need for a program to launch applications, however, I really like rofi to switch windows and use rofi primarily for this purpose.
-- If you're running Arch Linux, run the command below, otherwise get these packages however you have to source them according to your distribution:
+> bspwm relies on sxhkd for window management. sxhkd is a 'simple X hotkey daemon' or, in n00b terms, a program that assigns hotkeys to control windows in bspwm. sxhkd is coded incredibly well and could not be easier to configure once you understand how it works. compton is a 'standalone composite manager' or, in n00b terms, a program that makes your windows look cool. You need to install compton if you want fancy shadows, fading effects, transparency, etc. Lastly, rofi is a 'window switcher, run dialog, ssh-launcher and dmenu replacement'. Installing bspwm on top of XFCE really eliminates the need for a program to launch applications, however, I really like rofi to switch windows and use rofi primarily for this purpose.
+- If you're running Arch Linux, run the command below, otherwise install these packages however you have to source them according to your distribution:
 
 `pacman -S bspwm sxhkd compton rofi`
 

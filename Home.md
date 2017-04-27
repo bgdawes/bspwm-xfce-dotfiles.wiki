@@ -87,19 +87,32 @@ I'm pretty sure there is a more efficient / elegant way to initiate these applic
 The --config flag directs compton to start using the config file located in the user's home directory. You need to spell out the full user directory path. XFCE will not accept '~' as a user's home directory. The -b flag sets compton to run in the background.
 
 ## Dotfile notes
-### bspwm
-- bspwmrc
+### bspwm | bspwmrc
+There are a lot of resources out there to understand how this file works. For me, the most helpful guidance was understanding how this file controls mouse actions. The lines below allow the mouse to manipulate windows when the 'alt' key is drpressed: floating windows can be resized with the 'left click' button; floating windows can be moved with the 'right click' button; tiling windows can be resized with the 'left click' button.
+- bspc config pointer_modifier mod1
+- bspc config pointer_action1 resize_side
+- bspc config pointer_action1 resize_corner
+- bspc config pointer_action3 move
+
+### sxhkd | sxhkdrc
+sxhkd is great and it's also really easy to use. You assign a keybinding on one line and then in the line below, you indent, and then list the action you want to execute after pressing that keybinding. After reloading the config file (assigned to alt + Escape in my config file) the command will work or it won't. If it doesn't, something is wrong with the action you want to execute or the is a keybinding conflict.
+
+I like to leverage the function keys to execute the main features of bspwm:
+- F1: rotate windows
+- F2: circulate windows
+- F3: flip windows horizontal
+- F4: flip windows vertical
+- F5: alternate between the tiled and monocle layout
+- F6: balance windows
+- F7: increase window gap
+- F8: decrease window gap
+- F9: set the window state - floating
+- F10: set the window state - tiled
+- F11: set the window state - pseudo_tiled
+- F12: set the window state - fullscreen
+
+### compton | compton.conf
 Add notes
-
-### sxhkd
-- sxhkdrc
-Add notes
-
-### compton
-- compton.conf
-Add notes
-
-
 
 ### 
 

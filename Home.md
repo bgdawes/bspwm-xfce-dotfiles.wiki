@@ -15,7 +15,7 @@ If you are interested in tiling WM's but you're also an id10t (like me) the foll
 ## [OPTIONAL] Create new user: xfcebspwm
 
 
-> You may or may not want to do this step. If you've got a good setup already, I highly recommend doing this because any tweaks/changes/modifications you make won't f' up your existing setup; then, once you're happy with your configurations, apply the same settings to any user you like. Creating another user is a nice way to make your own sandbox.
+You may or may not want to do this step. If you've got a good setup already, I highly recommend doing this because any tweaks/changes/modifications you make won't f' up your existing setup; then, once you're happy with your configurations, apply the same settings to any user you like. Creating another user is a nice way to make your own sandbox.
 
 
 - Create a new user
@@ -30,14 +30,14 @@ If you are interested in tiling WM's but you're also an id10t (like me) the foll
 
 ### Set XFCE to forget user settings
 
-> If you do decide to create a new user (and you're running Arch), this step may also be necessary. There is a 'quirk' with Arch / XFCE respective to user settings described [here](https://forum.xfce.org/viewtopic.php?id=11509); following the steps below solved the problem for me.
+If you do decide to create a new user (and you're running Arch), this step may also be necessary. There is a 'quirk' with Arch / XFCE respective to user settings described [here](https://forum.xfce.org/viewtopic.php?id=11509); following the steps below solved the problem for me.
 
 - Edit file: /etc/systemd/logind.conf
 - Uncomment line #KillUserProcesses=no and change to ‘yes’
 
 
 ## Install bspwm, sxhkd, compton, and [OPTIONAL] rofi | Make directories | Copy Dots
-> bspwm relies on sxhkd to manipulate windows via assigned key bindings. sxhkd is a 'simple X hotkey daemon' or, in n00b terms, a program that assigns key bindings (i.e. hotkeys) to control windows in bspwm. sxhkd is coded incredibly well and could not be easier to configure once you understand how it works. compton is a 'standalone composite manager' or, in n00b terms, a program that makes your windows look cool. You need to install compton if you want fancy shadows, fading effects, transparency, etc. Lastly, rofi is a 'window switcher, run dialog, ssh-launcher and dmenu replacement'. Installing bspwm on top of XFCE really eliminates the need for a program to launch applications, however, I really like rofi to switch windows and use rofi primarily for this purpose.
+bspwm relies on sxhkd to manipulate windows via assigned key bindings. sxhkd is a 'simple X hotkey daemon' or, in n00b terms, a program that assigns key bindings (i.e. hotkeys) to control windows in bspwm. sxhkd is coded incredibly well and could not be easier to configure once you understand how it works. compton is a 'standalone composite manager' or, in n00b terms, a program that makes your windows look cool. You need to install compton if you want fancy shadows, fading effects, transparency, etc. Lastly, rofi is a 'window switcher, run dialog, ssh-launcher and dmenu replacement'. Installing bspwm on top of XFCE really eliminates the need for a program to launch applications, however, I really like rofi to switch windows and use rofi primarily for this purpose.
 - If you're running Arch Linux, run the command below, otherwise install these packages however you have to source them according to your distribution:
 
 `pacman -S bspwm sxhkd compton rofi`

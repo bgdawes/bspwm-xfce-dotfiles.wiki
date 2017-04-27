@@ -94,6 +94,8 @@ There are a lot of resources out there to understand how this file works. For me
 - bspc config pointer_action1 resize_corner
 - bspc config pointer_action3 move
 
+The other settings I have in this file set the number of workspaces, window paddings, etc.
+
 ### sxhkd | sxhkdrc
 sxhkd is great and it's also really easy to use. You assign a keybinding on one line and then in the line below, you indent, and then list the action you want to execute after pressing that keybinding. After reloading the config file (assigned to alt + Escape in my config file) the command will work or it won't. If it doesn't, something is wrong with the action you want to execute or there is a keybinding conflict.
 
@@ -110,6 +112,12 @@ I like to leverage the function keys to execute the main features of bspwm and t
 - F10: set the window state - tiled
 - F11: set the window state - pseudo_tiled
 - F12: set the window state - fullscreen
+
+I've also set up some hotkeys to move through workspaces:
+- alt + left or right arrow
+
+And some hotkeys to move through open windows on a workspace:
+- alt + up or down arrow
 
 ### compton | compton.conf
 I don't know what 90% of the shit does in the config file. 

@@ -59,7 +59,11 @@ bspwm relies on sxhkd to manipulate windows via assigned key bindings. sxhkd is 
 - Copy dotfiles to the directories you just created
 
 ## Deactivate xfwm4
-Add instructions to deactivate xfwm4
+- Open 'Session and Startup', and go to the 'Session' tab
+- Select xfwm4, click 'Immediately' and change it to the 'Never' option
+- Click the button: 'Save Session'
+- 
+
 
 ## Remove XFCE hotkeys
 Add instructions to remove all XFCE hotkeys

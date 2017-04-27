@@ -123,9 +123,13 @@ And some hotkeys to cycle through windows on a workspace:
 I don't know what 90% of the shit does in the config file. The most important part of this file (for me) was to set transparency. I wanted to set all 'unfocused' windows to be transparent. To do this, I had to adjust the opacity settings:
 
 `#################################`
+
 `#`
+
 `# Opacity`
+
 `#`
+
 `#################################`
 
 `menu-opacity = 1;`
@@ -138,6 +142,9 @@ I don't know what 90% of the shit does in the config file. The most important pa
 
 `frame-opacity = 1;`
 
+I also had to tweak these settings:
+'mark-wmwin-focused = false;'
+'mark-ovredir-focused = false;'
 
 ### rofi | config
 

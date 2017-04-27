@@ -74,6 +74,11 @@ bspwm relies on sxhkd to manipulate windows via assigned key bindings. sxhkd is 
 - Name: bspwm
 - Description: tiling-window-manager
 - Command: bspwm
+### Add compton
+- Name: compton
+- Description: composite-manager
+- Command: compton --config /home/xfcebspwm/.config/compton/compton.conf -b
+The --config flag directs compton to start using the config file located in the user's home directory. You need to spell out the full user directory path. XFCE will not accept '~' as a user's home directory. The -b flag sets compton to run in the background
 
 ## Dotfile notes
 Add configuration file notes

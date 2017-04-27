@@ -143,8 +143,9 @@ I don't know what 90% of the shit does in the config file. The most important pa
 `frame-opacity = 1;`
 
 I also had to tweak these settings:
-'mark-wmwin-focused = false;'
-'mark-ovredir-focused = false;'
+
+`mark-wmwin-focused = false;`
+`mark-ovredir-focused = false;`
 
 ### rofi | config
 

@@ -68,6 +68,7 @@ bspwm relies on sxhkd to manipulate windows via assigned key bindings. sxhkd is 
 - Remove **ALL** keyboard shortcuts - if you don't do this, sxhkd won't work
 
 ## Autostart required applications in XFCE
+I'm pretty sure there is a more efficient / elegant way to initiate these applications by editing xprofile or some such but since I'm a n00b and lazy, leveraging XFCE to autostart these applications is the easiest / most convenient option.
 - Open 'Session and Startup' in XFCE settings manager
 - Navigate to 'Application Autostart'
 ### Add bspwm

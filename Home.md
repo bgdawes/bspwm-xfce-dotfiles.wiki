@@ -75,6 +75,10 @@ I'm pretty sure there is a more efficient / elegant way to initiate these applic
 - Name: bspwm
 - Description: tiling-window-manager
 - Command: bspwm
+### Add sxhkd
+- Name: sxhkd
+- Description: x-hotkey-daemon
+- Command: sxhkd
 ### Add compton
 - Name: compton
 - Description: composite-manager

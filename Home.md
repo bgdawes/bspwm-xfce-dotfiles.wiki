@@ -70,10 +70,10 @@ bspwm relies on sxhkd to manipulate windows via assigned key bindings. sxhkd is 
 ## Autostart required applications in XFCE
 - Open 'Session and Startup' in XFCE settings manager
 - Navigate to 'Application Autostart'
-- Add bspwm
-1. Name: bspwm
-2. Description: tiling-window-manager
-3. Command: bspwm
+### Add bspwm
+- Name: bspwm
+- Description: tiling-window-manager
+- Command: bspwm
 
 ## Dotfile notes
 Add configuration file notes

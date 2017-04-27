@@ -59,7 +59,7 @@ bspwm relies on sxhkd to manipulate windows via assigned key bindings. sxhkd is 
 - Copy dotfiles to the directories you just created
 
 ## Deactivate xfwm4
-- Open 'Session and Startup', and go to the 'Session' tab
+- Open 'Session and Startup' in XFCE settings manager and go to the 'Session' tab
 - Select xfwm4, click 'Immediately' and change it to the 'Never' option
 - Click the button: 'Save Session'
 
@@ -68,7 +68,12 @@ bspwm relies on sxhkd to manipulate windows via assigned key bindings. sxhkd is 
 - Remove **ALL** keyboard shortcuts - if you don't do this, sxhkd won't work
 
 ## Autostart required applications in XFCE
-Add instructions to autostart bspwm, sxhkd, and compton
+- Open 'Session and Startup' in XFCE settings manager
+- Navigate to 'Application Autostart'
+- Add bspwm
+1. Name: bspwm
+2. Description: tiling-window-manager
+3. Command: bspwm
 
 ## Dotfile notes
 Add configuration file notes

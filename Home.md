@@ -84,10 +84,24 @@ I'm pretty sure there is a more efficient / elegant way to initiate these applic
 - Description: composite-manager
 - Command: compton --config /home/xfcebspwm/.config/compton/compton.conf -b
 
-The --config flag directs compton to start using the config file located in the user's home directory. You need to spell out the full user directory path. XFCE will not accept '~' as a user's home directory. The -b flag sets compton to run in the background
+The --config flag directs compton to start using the config file located in the user's home directory. You need to spell out the full user directory path. XFCE will not accept '~' as a user's home directory. The -b flag sets compton to run in the background.
 
 ## Dotfile notes
-Add configuration file notes
+### bspwm
+- bspwmrc
+Add notes
+
+### sxhkd
+- sxhkdrc
+Add notes
+
+### compton
+- compton.conf
+Add notes
+
+
+
+### 
 
 ## Additional notes
 Add notes to rename work sessions to follow roman numeral bspwm workspace naming convention 

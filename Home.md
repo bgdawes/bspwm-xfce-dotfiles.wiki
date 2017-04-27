@@ -19,7 +19,7 @@ I **heavily** referenced this [guide](http://feeblenerd.blogspot.com/2015/11/pre
 ## [OPTIONAL] Create new user: xfcebspwm
 
 
-You may or may not want to do this step. If you've got a good setup already, I highly recommend doing this because any tweaks/changes/modifications you make won't f' up your existing setup; then, once you're happy with your configurations, apply the same settings to any user you like. Creating another user is a nice way to make your own sandbox.
+You may or may not want to do this step. If you've got a good setup already, I highly recommend doing this because any tweaks/changes/modifications you make won't fuck up your existing setup; then, once you're happy with your configurations, apply the same settings to any user you like. Creating another user is a nice way to make your own sandbox.
 
 
 - Create a new user
@@ -95,9 +95,9 @@ There are a lot of resources out there to understand how this file works. For me
 - bspc config pointer_action3 move
 
 ### sxhkd | sxhkdrc
-sxhkd is great and it's also really easy to use. You assign a keybinding on one line and then in the line below, you indent, and then list the action you want to execute after pressing that keybinding. After reloading the config file (assigned to alt + Escape in my config file) the command will work or it won't. If it doesn't, something is wrong with the action you want to execute or the is a keybinding conflict.
+sxhkd is great and it's also really easy to use. You assign a keybinding on one line and then in the line below, you indent, and then list the action you want to execute after pressing that keybinding. After reloading the config file (assigned to alt + Escape in my config file) the command will work or it won't. If it doesn't, something is wrong with the action you want to execute or there is a keybinding conflict.
 
-I like to leverage the function keys to execute the main features of bspwm:
+I like to leverage the function keys to execute the main features of bspwm and these are the settings I have defined in my sxhkdrc file:
 - F1: rotate windows
 - F2: circulate windows
 - F3: flip windows horizontal
@@ -112,7 +112,7 @@ I like to leverage the function keys to execute the main features of bspwm:
 - F12: set the window state - fullscreen
 
 ### compton | compton.conf
-Add notes
+I don't know what 90% of the shit does in the config file. 
 
 ### 
 

@@ -149,7 +149,7 @@ I also had to make sure these settings equaled 'false':
 `mark-ovredir-focused = false;`
 
 ### rofi | config
-I really only use rofi to switch windows. I've enabled rofi to run by hitting 'alt-tab' and 'alt-return' (as defined in sxhkdrc). Rofi was also always transparent, even when focused. To fix this, I added the following settings to compton.conf:
+I really only use rofi to switch windows. I've enabled rofi to run by hitting 'alt-tab' [to switch windows] and 'alt-return' [to run applications] both defined in sxhkdrc. Rofi was also always transparent, even when focused. To fix this, I added the following settings to compton.conf:
 
 `# Specify a list of conditions of windows that should always be considered focused.`
 

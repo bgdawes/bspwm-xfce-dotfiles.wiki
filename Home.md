@@ -2,6 +2,10 @@
 
 If you are interested in tiling WM's but you're also an id10t (like me) the following guide below will walk you through setting up the best (imho) tiling WM ( **bspwm** ) to run alongside XFCE. This setup is nice for n00b id10ts because it grants you all of the great features of a tiling WM without having to sacrifice the conveniences of a DE (in this case, XFCE).
 
+I've written this guide from the perspective of a user running Arch Linux (because that's the distro that I run and it's the best Linux distro around ;] ). However, these instructions should be applicable to any system running XFCE, regardless of the distribution.
+
+I **heavily** referenced this [guide](http://feeblenerd.blogspot.com/2015/11/pretty-i3-with-xfce.html), substituting bspwm with i3, of course. This guide is a great resource, I had to make a few variations (outlined below) but this is a nice template to work off of when trying out different WM's under XFCE.
+
 **Table of Contents**
 - [[OPTIONAL] Create new user: xfcebspwm](https://github.com/bgdawes/bspwm-xfce-dotfiles/wiki#optional-create-new-user-xfcebspwm)
 - [Install bspwm, sxhkd, compton, and [OPTIONAL] rofi | Make directories | Copy Dots](https://github.com/bgdawes/bspwm-xfce-dotfiles/wiki#install-bspwm-sxhkd-compton-and-optional-rofi--make-directories--copy-dots)

@@ -121,6 +121,7 @@ And some hotkeys to cycle through windows on a workspace:
 
 ### compton | compton.conf
 I don't know what 90% of the shit does in the config file. The most important part of this file (for me) was to set transparency. I wanted to set all 'unfocused' windows to be transparent. To do this, I had to adjust the opacity settings:
+
 `#################################`
 `#`
 `# Opacity`

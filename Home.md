@@ -119,7 +119,7 @@ I've also set up some hotkeys to move through workspaces:
 And some hotkeys to cycle through windows on a workspace:
 - alt + up or down arrow
 
-**Note:** I haven't even scratched the surface of bspwm using only these commands. bspwm is such an incredibly versatile WM I'm almost ashamed to only be using these features. Explore the man page, search google, and look at other dots to fully leverage bspwm.
+**Note:** I haven't even scratched the surface of bspwm using by only using the commands listed above. bspwm is such an incredibly versatile WM I'm almost ashamed to only be using these features. Explore the man page, search google, and look at other dots to fully leverage bspwm.
 
 ### compton | compton.conf
 I honestly don't know what 90% of the shit in this config file even does, the most important part of this file (for me) was to set inactive window transparency. I wanted to set all 'unfocused' windows to be transparent. To do this, I had to adjust the opacity settings:

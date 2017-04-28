@@ -4,7 +4,7 @@ If you are interested in tiling WM's but you're also an id10t (like me) the foll
 
 I've written this guide from the perspective of a user running Arch Linux (because that's the distro that I run and it's the best Linux distro around ;] ). However, these instructions should be applicable to any system running XFCE, regardless of the distribution.
 
-I **heavily** referenced this [guide](http://feeblenerd.blogspot.com/2015/11/pretty-i3-with-xfce.html), substituting bspwm with i3, of course. This guide is a great resource, I had to make a few variations (outlined below) but this is a nice template to work off of when trying out different WM's under XFCE.
+I **heavily** referenced this [guide](http://feeblenerd.blogspot.com/2015/11/pretty-i3-with-xfce.html) as I was getting this setup to work, substituting bspwm with i3, of course. This guide is a great resource, I had to make a few variations (outlined below) but this is a nice template to work off of when trying out different WM's under XFCE.
 
 **Table of Contents**
 - [[OPTIONAL] Create new user: xfcebspwm](https://github.com/bgdawes/bspwm-xfce-dotfiles/wiki#optional-create-new-user-xfcebspwm)

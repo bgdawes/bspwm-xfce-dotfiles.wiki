@@ -159,5 +159,10 @@ I've enabled rofi to run by hitting 'alt-tab' [to switch windows] and 'alt-retur
 
 `focus-exclude = ["name = 'rofi'"];`
 
+The [rofi website](https://davedavenport.github.io/rofi/p11-Generator.html) has a really cool page to generate a custom theme. I like black and green. I selected these colors then copypasta into the rofi dot.
+
+### termite | config
+The only elements I really adjusted here were 'font' and '[colors]'. For font, set this to whatever you've got installed on your system that you like, for me, that is ['Hack'](https://www.archlinux.org/packages/extra/any/ttf-hack/). For colors, I really dig the website [terminal.sexy](http://terminal.sexy/). The color scheme I'm using is a very slight variation of '/collection/x-dotshare' with foreground et al changed to #00FF00.
+
 ## Additional notes
 Add notes to rename work sessions to follow roman numeral bspwm workspace naming convention 

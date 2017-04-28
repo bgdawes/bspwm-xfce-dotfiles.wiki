@@ -119,7 +119,7 @@ I've also set up some hotkeys to move through workspaces:
 And some hotkeys to cycle through windows on a workspace:
 - alt + up or down arrow
 
-**Note:** I haven't even scratched the surface of bspwm using by only using the commands listed above. bspwm is such an incredibly versatile WM I'm almost ashamed to only be using these features. Explore the man page, search google, and look at other dots to fully leverage bspwm.
+**Note:** I haven't even scratched the surface of bspwm by using the small number of commands listed above. bspwm is such an incredibly versatile WM I'm almost ashamed to only be using these features. Explore the man page, search google, and look at other dots to fully leverage bspwm. Do better than me. You're worth it.
 
 ### compton | compton.conf
 I honestly don't know what 90% of the shit in this config file even does, the most important part of this file (for me) was to set inactive window transparency. I wanted to set all 'unfocused' windows to be transparent. To do this, I had to adjust the opacity settings:
@@ -151,7 +151,9 @@ I also had to make sure these settings equaled 'false':
 `mark-ovredir-focused = false;`
 
 ### rofi | config
-I really only use rofi to switch windows. I've enabled rofi to run by hitting 'alt-tab' [to switch windows] and 'alt-return' [to run applications] both defined in sxhkdrc. Rofi was also always transparent, even when focused. To fix this, I had to add the following settings to **compton.conf**:
+I really only use rofi to switch windows. 
+**Note to anyone reading - please let me know if you have a cool way to switch windows other than rofi!!!**
+I've enabled rofi to run by hitting 'alt-tab' [to switch windows] and 'alt-return' [to run applications] both defined in sxhkdrc. Rofi was also always transparent, even when focused. To fix this, I had to add the following settings to **compton.conf**:
 
 `# Specify a list of conditions of windows that should always be considered focused.`
 

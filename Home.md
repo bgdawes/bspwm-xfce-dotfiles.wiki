@@ -165,4 +165,4 @@ The [rofi website](https://davedavenport.github.io/rofi/p11-Generator.html) has 
 The only elements I really adjusted here were 'font' and '[colors]'. For font, set this to whatever you've got installed on your system that you like, for me, that is ['Hack'](https://www.archlinux.org/packages/extra/any/ttf-hack/). For colors, I really dig the website [terminal.sexy](http://terminal.sexy/). The color scheme I'm using is a very slight variation of '/collection/x-dotshare' with foreground et al changed to #00FF00.
 
 ## Additional notes
-Add notes to rename work sessions to follow roman numeral bspwm workspace naming convention 
+bspwm uses roman numerals to name workspaces. I like this naming convention. To adjust this setting, open XFCE's settings manager, select workspaces, adjust the number of workspaces to match the number of workspaces you have defined in your bspwmrc file and rename them with roman numerals by simply clicking the 'workspace' name.

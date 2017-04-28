@@ -37,7 +37,7 @@ You may or may not want to do this step. If you've got a good setup already, I h
 If you do decide to create a new user (and you're running Arch), this step may also be necessary. There is a 'quirk' with Arch / XFCE respective to user settings described [here](https://forum.xfce.org/viewtopic.php?id=11509); following the steps below solved the problem for me.
 
 - Edit file: /etc/systemd/logind.conf
-- Uncomment line #KillUserProcesses=no and change to ‘yes’
+- Uncomment line `#KillUserProcesses=no and change to ‘yes’`
 
 
 ## Install bspwm, sxhkd, compton, and [OPTIONAL] rofi | Make directories | Copy Dots
